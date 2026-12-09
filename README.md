@@ -3,6 +3,10 @@
 Agentic RAG: a **LangGraph** agent with a local **Qdrant** vector DB and **Groq** LLMs,
 answering questions about a fictional F1 parts company (Lorem Car Motors).
 
+<p align="center">
+  <img src="docs/screenshots/demo-framed.png" alt="Agent Lab web UI answering a question with Wikipedia and company-knowledge tool calls" width="900">
+</p>
+
 **Requirements:** Python 3.12+, uv, Node.js 20.19+ / 22.12+, a Groq API key.
 
 ## Setup
