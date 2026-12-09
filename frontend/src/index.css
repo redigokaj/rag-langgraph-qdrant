@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Every --color-* here becomes a Tailwind color:
+ *   --color-surface -> bg-surface, border-surface, text-surface, ...
+ * Dark mode just redefines the same variables, so components need no `dark:` classes.
+ */
+@theme {
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0f2f5;
+  --color-line: #dde1e7;
+  --color-ink: #16191f;
+  --color-muted: #5d6573;
+  --color-accent: #c8102e; /* racing red */
+  --color-kb: #1f6feb; /* company knowledge (Qdrant) */
+  --color-wiki: #7c3aed; /* Wikipedia */
+  --color-reason: #c2410c; /* LLM reasoning */
+  --color-ok: #15803d;
+  --color-warn: #a16207;
+  --color-bad: #b91c1c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f1115;
+    --color-surface: #171a21;
+    --color-surface-2: #1e222b;
+    --color-line: #2c313c;
+    --color-ink: #e6e8ec;
+    --color-muted: #9aa3b2;
+    --color-accent: #ef3b4f;
+    --color-kb: #58a6ff;
+    --color-wiki: #a78bfa;
+    --color-reason: #fb923c;
+    --color-ok: #4ade80;
+    --color-warn: #facc15;
+    --color-bad: #f87171;
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink antialiased;
+  }
+}
