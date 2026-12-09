@@ -34,7 +34,7 @@ uv run python -m app.api
 ```
 Open http://localhost:8000.
 
-# Run for Production on a custom port
+# Run on a custom port and host ip address
 ```bash
 uv run uvicorn app.api:app --reload --host 0.0.0.0 --port 8888
 ```
